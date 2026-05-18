@@ -1,13 +1,15 @@
 import HeroCarousel from './components/HeroCarousel';
-import ReviewsMarquee from './components/ReviewsMarquee';
 import MenuSection from './components/MenuSection';
+import ReviewsMarquee from './components/ReviewsMarquee';
+import ContactSection from './components/ContactSection';
 
 export default function App() {
   return (
     <div>
       <HeroCarousel />
-      <ReviewsMarquee />
       <MenuSection />
+      <ReviewsMarquee />
+      <ContactSection />
     </div>
   );
 }
